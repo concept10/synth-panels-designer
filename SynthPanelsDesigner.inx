@@ -87,7 +87,7 @@
                     <label appearance="header"  gui-description="Set the panel dimensions!">DIMENSIONS</label>
                     <separator/>
                     <label appearance="header">Eurorack / VCVRack</label>
-                    <param name="eurorack_panel_hp" type="int" min="2" max="72"  _gui-text="HP">4</param>
+                    <param name="eurorack_panel_hp" type="int" min="2" max="72"  gui-text="HP">4</param>
                     <separator/>
                     
                     <label appearance="header">Moog / Dotcom</label>
@@ -152,31 +152,31 @@
                     <separator/>
                     <hbox>
                         <vbox>
-                            <param name="panel_holes" type="boolean" _gui-text="Add holes">false</param>
-                            <param name="panel_centers" type="boolean" _gui-text="Mark Hole Centers">false</param>
+                            <param name="panel_holes" type="boolean" gui-text="Add holes">false</param>
+                            <param name="panel_centers" type="boolean" gui-text="Mark Hole Centers">false</param>
                          </vbox>
                          <vbox>
-                            <param name="panel_oval" type="boolean" _gui-text="Oval Holes">false</param>
+                            <param name="panel_oval" type="boolean" gui-text="Oval Holes">false</param>
                             
                         </vbox>
                     </hbox>
                     <spacer/>
                     <label appearance="header">SCREWS for VCVRack</label>
                     <separator/>
-                        <param name="panel_screws" type="boolean" _gui-text="Add screws">false</param>
-                        <param name="panel_screw_type" type="optiongroup" appearance="combo"  _gui-text="Screw type">
+                        <param name="panel_screws" type="boolean" gui-text="Add screws">false</param>
+                        <param name="panel_screw_type" type="optiongroup" appearance="combo"  gui-text="Screw type">
                             <item value="1">Knurled</item>
                             <item value="2">Pan</item>
                             <item value="3">Phillips</item>
                         </param>
-                        <param name="panel_screw_radius" type="float" min="1" max="5" default="5" precision="2" _gui-text="Screw dimension">5</param>
-                        <param name="panel_screw_color" type="color" appearance="colorbutton" _gui-text="Screw color" default="#fefefe"></param>
-                        <param name="panel_screw_stroke_color" type="color" appearance="colorbutton" _gui-text="Screw stroke color" default="#fefefe"></param>
-                        <param name="panel_screw_stroke_width" type="float" min="0" max="10" default="0.3" precision="2" _gui-text="Screw stroke width">0.3</param>
+                        <param name="panel_screw_radius" type="float" min="1" max="5" default="5" precision="2" gui-text="Screw dimension">5</param>
+                        <param name="panel_screw_color" type="color" appearance="colorbutton" gui-text="Screw color" default="#fefefe"></param>
+                        <param name="panel_screw_stroke_color" type="color" appearance="colorbutton" gui-text="Screw stroke color" default="#fefefe"></param>
+                        <param name="panel_screw_stroke_width" type="float" min="0" max="10" default="0.3" precision="2" gui-text="Screw stroke width">0.3</param>
                     <spacer/>
                     <label appearance="header">UTILITIES</label>
                     <separator/>
-                    <param name="panel_lasercut" type="boolean" _gui-text="Use lasercut design">false</param>
+                    <param name="panel_lasercut" type="boolean" gui-text="Use lasercut design">false</param>
                     <spacer/>
                 </vbox>
             </hbox>
@@ -195,18 +195,18 @@
                 <spacer/>
                 <vbox>
                     <label appearance="header">STYLE</label>
-                    <param name="knob_main_style" type="optiongroup" _gui-text="Knob style" default="1">
-                       <option value="1">Regular</option>
-                       <option value="2">Vintage</option>
+                    <param name="knob_main_style" type="optiongroup" gui-text="Knob style" default="1">
+                       <item value="1">Regular</item>
+                       <item value="2">Vintage</item>
                     </param>
                     <separator/>
-                    <param name="knob_vintage_color" type="color" appearance="colorbutton" _gui-text="Vintage color" default="#333333"></param>
-                    <param name="knob_vintage_stroke_color" type="color" appearance="colorbutton" _gui-text="Vintage stroke color" default="#333333"></param>
+                    <param name="knob_vintage_color" type="color" appearance="colorbutton" gui-text="Vintage color" default="#333333"></param>
+                    <param name="knob_vintage_stroke_color" type="color" appearance="colorbutton" gui-text="Vintage stroke color" default="#333333"></param>
                     <separator/>
-                    <param name="knob_vintage_dimension" type="float" min="1" max="40" default="10" precision="2" _gui-text="Vintage dimension">10</param>
-                    <param name="knob_vintage_stroke_width" type="float" min="0" max="10" default="0.3" precision="2" _gui-text="Vintage sroke width">0.3</param>
-                    <param name="knob_vintage_sides" type="int" min="0" max="360" default="7"  _gui-text="Vintage sides">7</param> 
-                    <param name="knob_vintage_transform" type="float" min="0" max="10" default="1" precision="2" _gui-text="Vintage transform">1</param> 
+                    <param name="knob_vintage_dimension" type="float" min="1" max="40" default="10" precision="2" gui-text="Vintage dimension">10</param>
+                    <param name="knob_vintage_stroke_width" type="float" min="0" max="10" default="0.3" precision="2" gui-text="Vintage sroke width">0.3</param>
+                    <param name="knob_vintage_sides" type="int" min="0" max="360" default="7"  gui-text="Vintage sides">7</param> 
+                    <param name="knob_vintage_transform" type="float" min="0" max="10" default="1" precision="2" gui-text="Vintage transform">1</param> 
             
                 </vbox>
                 <spacer/>
@@ -215,23 +215,23 @@
                 <vbox>
                     <label appearance="header">COLORS</label>
                     <separator/>
-                    <param name="knob_main_color" type="color" appearance="colorbutton" _gui-text="Main color" default="#fefefe"></param>
-                    <param name="knob_main_stroke_color" type="color" appearance="colorbutton" _gui-text="Main stroke color" default="#333333"></param>
+                    <param name="knob_main_color" type="color" appearance="colorbutton" gui-text="Main color" default="#fefefe"></param>
+                    <param name="knob_main_stroke_color" type="color" appearance="colorbutton" gui-text="Main stroke color" default="#333333"></param>
                     <separator/>
-                    <param name="knob_add_tick" type="boolean" _gui-text="Add Tick">false</param>
-                    <param name="knob_tick_color" type="color" appearance="colorbutton" _gui-text="Tick color" default="#333333"></param>
+                    <param name="knob_add_tick" type="boolean" gui-text="Add Tick">false</param>
+                    <param name="knob_tick_color" type="color" appearance="colorbutton" gui-text="Tick color" default="#333333"></param>
                     <param name="knob_tick_type" type="optiongroup" gui-text="Tick type">
-                       <option value="1">Line</option>
-                       <option value="2">Dot</option>
+                       <item value="1">Line</item>
+                       <item value="2">Dot</item>
                     </param>
                     <separator/>
-                    <param name="knob_add_skirt" type="boolean" _gui-text="Add Skirt">false</param>
-                    <param name="knob_skirt_color" type="color" appearance="colorbutton" _gui-text="Skirt color" default="#fefefe"></param>
-                    <param name="knob_skirt_stroke_color" type="color" appearance="colorbutton" _gui-text="Skirt stroke color" default="#333333"></param>
+                    <param name="knob_add_skirt" type="boolean" gui-text="Add Skirt">false</param>
+                    <param name="knob_skirt_color" type="color" appearance="colorbutton" gui-text="Skirt color" default="#fefefe"></param>
+                    <param name="knob_skirt_stroke_color" type="color" appearance="colorbutton" gui-text="Skirt stroke color" default="#333333"></param>
                     <separator/>
                     
-                    <param name="knob_add_arrow" type="boolean" _gui-text="Add arrow to skirt">false</param>
-                    <param name="knob_arrow_color" type="color" appearance="colorbutton" _gui-text="Arrow color" default="#FFFFFF"></param>
+                    <param name="knob_add_arrow" type="boolean" gui-text="Add arrow to skirt">false</param>
+                    <param name="knob_arrow_color" type="color" appearance="colorbutton" gui-text="Arrow color" default="#FFFFFF"></param>
                     <spacer/>
                 </vbox>
                 <spacer/>
@@ -240,24 +240,24 @@
                 <vbox>
                     <label appearance="header">DIMENSIONS</label>
                     <separator/>
-                    <param name="knob_main_dimension" type="float" min="4" max="40" default="10" precision="2" _gui-text="Main dimension">10</param>
-                    <param name="knob_main_stroke_width" type="float" min="0" max="5" default="0.5" precision="1" _gui-text="Main stroke width">0.5</param>
+                    <param name="knob_main_dimension" type="float" min="4" max="40" default="10" precision="2" gui-text="Main dimension">10</param>
+                    <param name="knob_main_stroke_width" type="float" min="0" max="5" default="0.5" precision="1" gui-text="Main stroke width">0.5</param>
                     <separator/>
            
-                    <param name="knob_tick_width" type="float" min="0" max="5" default="0.5" precision="1" _gui-text="Tick width">0.5</param>
-                    <param name="knob_tick_lenght" type="float" min="0" max="40" default="5.5" precision="1" _gui-text="Tick leght/position">5.5</param>
+                    <param name="knob_tick_width" type="float" min="0" max="5" default="0.5" precision="1" gui-text="Tick width">0.5</param>
+                    <param name="knob_tick_lenght" type="float" min="0" max="40" default="5.5" precision="1" gui-text="Tick leght/position">5.5</param>
                     <spacer/>
                     <spacer/>
                     <separator/>
 
                     <spacer/>
-                    <param name="knob_skirt_dimension" type="float" min="4" max="40" default="12" precision="1" _gui-text="Skirt dimension">12</param>
-                    <param name="knob_skirt_stroke_width" type="float" min="0" max="5" default="0.5" precision="1" _gui-text="Skirt stroke">0.5</param>
+                    <param name="knob_skirt_dimension" type="float" min="4" max="40" default="12" precision="1" gui-text="Skirt dimension">12</param>
+                    <param name="knob_skirt_stroke_width" type="float" min="0" max="5" default="0.5" precision="1" gui-text="Skirt stroke">0.5</param>
                     <spacer/>
                     
                     <separator/>
                     <spacer/>
-                    <param name="knob_arrow_width" type="float" min="-10" max="0" default="-2" precision="2" _gui-text="Arrow width">-2</param>
+                    <param name="knob_arrow_width" type="float" min="-10" max="0" default="-2" precision="2" gui-text="Arrow width">-2</param>
                 </vbox>
                 <spacer/>
                 <separator/>
@@ -265,9 +265,9 @@
                 <vbox>
 				    <label appearance="header">POSITION</label>
 					<separator/>
-					<param name="knob_pos_define" type="boolean" _gui-text="Define knob position">false</param>
-					<param name="knob_pos_x" type="float" min="0" max="10000" default="10" precision="2" _gui-text="X position">10.0</param>
-					<param name="knob_pos_y" type="float" min="0" max="10000" default="10" precision="2" _gui-text="Y position">10.0</param>
+					<param name="knob_pos_define" type="boolean" gui-text="Define knob position">false</param>
+					<param name="knob_pos_x" type="float" min="0" max="10000" default="10" precision="2" gui-text="X position">10.0</param>
+					<param name="knob_pos_y" type="float" min="0" max="10000" default="10" precision="2" gui-text="Y position">10.0</param>
 					<separator/>
 				</vbox>
             </hbox>
@@ -276,28 +276,28 @@
             <hbox>
                 <vbox>
                     <label appearance="header">ARC</label>
-                    <param name="knob_scale_arc_color" type="color" appearance="colorbutton" _gui-text="Arc color" default="#333333"></param>
+                    <param name="knob_scale_arc_color" type="color" appearance="colorbutton" gui-text="Arc color" default="#333333"></param>
 
                     <separator/>
-                    <param name="knob_scale_add_arc" type="boolean" _gui-text="Draw arc">true</param>
-                    <param indent="1" name="knob_scale_add_outer_arc" type="boolean" _gui-text="Draw outer arc">false</param>
+                    <param name="knob_scale_add_arc" type="boolean" gui-text="Draw arc">true</param>
+                    <param indent="1" name="knob_scale_add_outer_arc" type="boolean" gui-text="Draw outer arc">false</param>
                     
-                    <param name="knob_scale_outer_arc_offset" type="float" min="-10" max="10" default="0.5" precision="2" _gui-text="Outer arc offset" >0.5</param>
-                    <param name="knob_scale_arc_width" type="float" min="0" max="10" default="0.5" precision="1" _gui-text="Arc line width">0.5</param>
-                    <param name="knob_scale_arc_radius" type="float" min="0" max="40" default="1" precision="1" _gui-text="Scale radius">10</param>
-                    <param name="knob_scale_arc_angle" type="int" min="-360" max="360" default="135" precision="1" _gui-text="Angle">45</param> 
-                    <param name="knob_scale_arc_rotation" type="int" min="-360" max="360" default="45" precision="1" _gui-text="Rotation">145</param>  
-                    <param name="knob_scale_arc_angle_offset" type="float" min="-360" max="360" default="1" precision="3" _gui-text="Arc angle offset">10</param>
-                    <param name="knob_scale_outer_arc_angle_offset" type="float" min="-360" max="360" default="1" precision="3" _gui-text="Outer arc angle offset">10</param>
+                    <param name="knob_scale_outer_arc_offset" type="float" min="-10" max="10" default="0.5" precision="2" gui-text="Outer arc offset" >0.5</param>
+                    <param name="knob_scale_arc_width" type="float" min="0" max="10" default="0.5" precision="1" gui-text="Arc line width">0.5</param>
+                    <param name="knob_scale_arc_radius" type="float" min="0" max="40" default="1" precision="1" gui-text="Scale radius">10</param>
+                    <param name="knob_scale_arc_angle" type="int" min="-360" max="360" default="135" precision="1" gui-text="Angle">45</param> 
+                    <param name="knob_scale_arc_rotation" type="int" min="-360" max="360" default="45" precision="1" gui-text="Rotation">145</param>  
+                    <param name="knob_scale_arc_angle_offset" type="float" min="-360" max="360" default="1" precision="3" gui-text="Arc angle offset">10</param>
+                    <param name="knob_scale_outer_arc_angle_offset" type="float" min="-360" max="360" default="1" precision="3" gui-text="Outer arc angle offset">10</param>
                     
                     <!-- <spacer/>
-                    <param name="knob_scale_close_arcs" type="boolean" _gui-text="Close arcs">false</param>
+                    <param name="knob_scale_close_arcs" type="boolean" gui-text="Close arcs">false</param>
                    
                     <param name="knob_scale_close_arcs_lr" type="optiongroup" gui-text="Type of closure">
-                       <option value="0">Normal</option>
-                       <option value="1">Pointed</option>
-                       <option value="2">Left to Right</option>
-                       <option value="3">Right to Left</option>
+                       <item value="0">Normal</item>
+                       <item value="1">Pointed</item>
+                       <item value="2">Left to Right</item>
+                       <item value="3">Right to Left</item>
                     </param>
                     <spacer/> -->
                 </vbox>
@@ -306,68 +306,68 @@
                 <spacer/>
                 <vbox>
                     <label appearance="header">TICKS</label>
-                    <param name="knob_scale_ticks_color" type="color" appearance="colorbutton" _gui-text="Ticks color" default="#333333"></param>
+                    <param name="knob_scale_ticks_color" type="color" appearance="colorbutton" gui-text="Ticks color" default="#333333"></param>
                     <separator/>
-                    <param name="knob_scale_add_ticks" type="boolean" _gui-text="Add ticks">false</param>
-                    <param name="knob_scale_inner_ticks" type="boolean" _gui-text="Inner ticks">false</param>
+                    <param name="knob_scale_add_ticks" type="boolean" gui-text="Add ticks">false</param>
+                    <param name="knob_scale_inner_ticks" type="boolean" gui-text="Inner ticks">false</param>
                     <param name="knob_scale_ticks_type" type="optiongroup" gui-text="Ticks type">
-                       <option value="1">Marks</option>
-                       <option value="2">Dots</option>
+                       <item value="1">Marks</item>
+                       <item value="2">Dots</item>
                     </param>
                     <spacer/>
-                    <param name="knob_scale_ticks_number" type="int" min="2" max="360" default="10" precision="1" _gui-text="Number of tick">10</param>
-                    <!-- param name="knob_scale_ticks_lenght" type="float" min="0" max="20" default="1" precision="2" _gui-text="Ticks lenght/radius">2</param -->
-                    <param name="knob_scale_ticks_start_lenght" type="float" min="0.1" max="999" default="1" precision="1" _gui-text="Ticks start lenght/radius">2</param>
-                    <param name="knob_scale_ticks_end_lenght" type="float" min="0" max="999" default="1" precision="1" _gui-text="Ticks end lenght">2</param>
-                    <param name="knob_scale_ticks_width" type="float" min="0" max="10" default="1" precision="2" _gui-text="Ticks width">2</param>
-                    <param name="knob_scale_ticks_accent_number" type="int" min="0" max="360" default="0" precision="1" _gui-text="Accent every x ticks">2</param>
-                    <param name="Knob_scale_ticks_accent_lenght" type="float" min="0" max="20" default="1" precision="2" _gui-text="Accent lenght">1</param>
-                    <param name="knob_scale_ticks_accent_width" type="float" min="0" max="10" default="1" precision="2" _gui-text="Accent width">2</param>
-                    <param name="knob_scale_ticks_offset" type="float" min="-999" max="999" default="1" precision="2" _gui-text="Ticks offset">0</param>
+                    <param name="knob_scale_ticks_number" type="int" min="2" max="360" default="10" precision="1" gui-text="Number of tick">10</param>
+                    <!-- param name="knob_scale_ticks_lenght" type="float" min="0" max="20" default="1" precision="2" gui-text="Ticks lenght/radius">2</param -->
+                    <param name="knob_scale_ticks_start_lenght" type="float" min="0.1" max="999" default="1" precision="1" gui-text="Ticks start lenght/radius">2</param>
+                    <param name="knob_scale_ticks_end_lenght" type="float" min="0" max="999" default="1" precision="1" gui-text="Ticks end lenght">2</param>
+                    <param name="knob_scale_ticks_width" type="float" min="0" max="10" default="1" precision="2" gui-text="Ticks width">2</param>
+                    <param name="knob_scale_ticks_accent_number" type="int" min="0" max="360" default="0" precision="1" gui-text="Accent every x ticks">2</param>
+                    <param name="Knob_scale_ticks_accent_lenght" type="float" min="0" max="20" default="1" precision="2" gui-text="Accent lenght">1</param>
+                    <param name="knob_scale_ticks_accent_width" type="float" min="0" max="10" default="1" precision="2" gui-text="Accent width">2</param>
+                    <param name="knob_scale_ticks_offset" type="float" min="-999" max="999" default="1" precision="2" gui-text="Ticks offset">0</param>
                  <spacer/>
                 </vbox>
                  <spacer/>
                 <separator/>
                 <spacer/>
                 <vbox>
-                    <param name="knob_scale_add_tick_dots" type="boolean" _gui-text="Add tick dots">false</param>
-                    <param name="knob_scale_add_tick_dots_offset" type="float" min="-999" max="999" default="1" precision="2" _gui-text="Tick dots offset">0</param>
-                    <param name="knob_scale_add_tick_dots_radius" type="float" min="-999" max="999" default="1" precision="2" _gui-text="Tick dots radius">0.3</param>
-                    <param name="knob_scale_multiple_dots_number" type="int" min="1" max="360" default="1" precision="1" _gui-text="Multiple dots">1</param>
-                    <param name="knob_scale_multiple_dots_offset" type="float" min="-999" max="999" default="2" precision="2" _gui-text="Multiple dots offset">2</param>
+                    <param name="knob_scale_add_tick_dots" type="boolean" gui-text="Add tick dots">false</param>
+                    <param name="knob_scale_add_tick_dots_offset" type="float" min="-999" max="999" default="1" precision="2" gui-text="Tick dots offset">0</param>
+                    <param name="knob_scale_add_tick_dots_radius" type="float" min="-999" max="999" default="1" precision="2" gui-text="Tick dots radius">0.3</param>
+                    <param name="knob_scale_multiple_dots_number" type="int" min="1" max="360" default="1" precision="1" gui-text="Multiple dots">1</param>
+                    <param name="knob_scale_multiple_dots_offset" type="float" min="-999" max="999" default="2" precision="2" gui-text="Multiple dots offset">2</param>
                     <spacer/>
                     <separator/>
                     <label appearance="header" >SUBTICKS</label>
-                    <param name="knob_scale_subticks_color" type="color" appearance="colorbutton" _gui-text="Subticks color" default="#333333"></param>
+                    <param name="knob_scale_subticks_color" type="color" appearance="colorbutton" gui-text="Subticks color" default="#333333"></param>
                     <separator/>
-                    <param name="knob_scale_add_subticks" type="boolean" _gui-text="Add subticks">false</param>
+                    <param name="knob_scale_add_subticks" type="boolean" gui-text="Add subticks">false</param>
                     <param name="knob_scale_subticks_type" type="optiongroup" gui-text="Subticks type" appearance="radio">
-                       <option value="1">Marks</option>
-                       <option value="2">Dots</option>
+                       <item value="1">Marks</item>
+                       <item value="2">Dots</item>
                     </param>
                     <spacer/>
-                    <param name="knob_scale_subticks_number" type="int" min="1" max="360" default="0" precision="1" _gui-text="Number of subticks">1</param>
-                    <param name="knob_scale_subticks_lenght" type="float" min="0.1" max="20" default="1" precision="2" _gui-text="Subticks lenght/radius">1</param>
-                    <param name="knob_scale_subticks_width" type="float" min="0.1" max="10" default="1" precision="2" _gui-text="Subticks width">1</param>
-                    <param name="knob_scale_subticks_offset" type="float" min="-999" max="999" default="1" precision="2" _gui-text="Subticks offset">0</param>
+                    <param name="knob_scale_subticks_number" type="int" min="1" max="360" default="0" precision="1" gui-text="Number of subticks">1</param>
+                    <param name="knob_scale_subticks_lenght" type="float" min="0.1" max="20" default="1" precision="2" gui-text="Subticks lenght/radius">1</param>
+                    <param name="knob_scale_subticks_width" type="float" min="0.1" max="10" default="1" precision="2" gui-text="Subticks width">1</param>
+                    <param name="knob_scale_subticks_offset" type="float" min="-999" max="999" default="1" precision="2" gui-text="Subticks offset">0</param>
                 </vbox>
                 <spacer/>
                 <separator/>
                 <spacer/>
                 <vbox>
                     <label appearance="header">LABELS</label>
-                    <param name="knob_scale_label_color" type="color" appearance="colorbutton" _gui-text="Label color" default="#333333"></param>
+                    <param name="knob_scale_label_color" type="color" appearance="colorbutton" gui-text="Label color" default="#333333"></param>
                     <separator/>
-                    <param name="knob_scale_add_label" type="boolean" _gui-text="Add labels">false</param>
-                    <param name="knob_scale_label_start_number" type="float" min="-9999" max="10000" default="1" precision="1" _gui-text="Start value">1</param>
-                    <param name="knob_scale_label_end_number" type="float" min="-99999" default="10" max="10000" precision="1" _gui-text="End value">10</param>
-                    <param name="knob_scale_add_plus_sign" type="boolean" _gui-text="Add '+' sign to positive numbers">false</param>
-                    <param name="knob_scale_label_rounding_float" type="int" min="0" max="3" default="0" precision="1" _gui-text="Rounding float">0</param>
-                    <param name="knob_scale_label_reverse_order" type="boolean" _gui-text="Reverse order">false</param>
-                    <param name="knob_scale_label_font_size" type="float" min="1" max="10" default="1" precision="1" _gui-text="Label size">10</param>
-                    <param name="knob_scale_label_offset" type="float" min="-10" max="10" default="1" precision="2" _gui-text="Label offset">10</param>
+                    <param name="knob_scale_add_label" type="boolean" gui-text="Add labels">false</param>
+                    <param name="knob_scale_label_start_number" type="float" min="-9999" max="10000" default="1" precision="1" gui-text="Start value">1</param>
+                    <param name="knob_scale_label_end_number" type="float" min="-99999" default="10" max="10000" precision="1" gui-text="End value">10</param>
+                    <param name="knob_scale_add_plus_sign" type="boolean" gui-text="Add '+' sign to positive numbers">false</param>
+                    <param name="knob_scale_label_rounding_float" type="int" min="0" max="3" default="0" precision="1" gui-text="Rounding float">0</param>
+                    <param name="knob_scale_label_reverse_order" type="boolean" gui-text="Reverse order">false</param>
+                    <param name="knob_scale_label_font_size" type="float" min="1" max="10" default="1" precision="1" gui-text="Label size">10</param>
+                    <param name="knob_scale_label_offset" type="float" min="-10" max="10" default="1" precision="2" gui-text="Label offset">10</param>
                     <param name="knob_scale_label_add_suffix" type="string" gui-text="Label suffix" width="1"></param>
-                    <param name="knob_scale_label_add_customtext" type="boolean" _gui-text="Add custom text">false</param>
+                    <param name="knob_scale_label_add_customtext" type="boolean" gui-text="Add custom text">false</param>
                     <param name="knob_scale_label_customtext" type="string" gui-text="Custom text"></param>
                     <label xml:space="preserve">
                         - Comma separated words
@@ -380,29 +380,29 @@
                 <vbox>
                     <label appearance="header">UTILITIES</label>
                     <label appearance="header">CENTERING CIRCLE</label>
-                    <param name="knob_scale_add_centering_circle" type="boolean" _gui-text="Add centering circle">false</param>
-                    <param name="knob_scale_utilities_centering_color" type="color" appearance="colorbutton" _gui-text="Line color" default="#008000"></param>
-                    <param name="knob_scale_utilities_centering_line_width" type="float" min="0" max="10" default="1" precision="2" _gui-text="Line width">0.1</param>
-                    <param name="knob_scale_utilities_centering_guide_offset" type="float" min="0" max="100" default="3" precision="2" _gui-text="Guide offset">3</param>
+                    <param name="knob_scale_add_centering_circle" type="boolean" gui-text="Add centering circle">false</param>
+                    <param name="knob_scale_utilities_centering_color" type="color" appearance="colorbutton" gui-text="Line color" default="#008000"></param>
+                    <param name="knob_scale_utilities_centering_line_width" type="float" min="0" max="10" default="1" precision="2" gui-text="Line width">0.1</param>
+                    <param name="knob_scale_utilities_centering_guide_offset" type="float" min="0" max="100" default="3" precision="2" gui-text="Guide offset">3</param>
                     <separator/>
                     <separator/>
                     <label appearance="header">PANEL DRILLING PLAN</label>
-                    <param name="knob_scale_utilities_add_drill_guide" type="boolean" _gui-text="Add drill guide">true</param>
-                    <param name="knob_scale_utilities_drill_guide_type" type="optiongroup" _gui-text="Drill guide type" appearance="combo">
-                        <option value="2">Cross</option>
-                        <option value="3">Dot</option>
-                        <option value="4">Circle</option>
+                    <param name="knob_scale_utilities_add_drill_guide" type="boolean" gui-text="Add drill guide">true</param>
+                    <param name="knob_scale_utilities_drill_guide_type" type="optiongroup" gui-text="Drill guide type" appearance="combo">
+                        <item value="2">Cross</item>
+                        <item value="3">Dot</item>
+                        <item value="4">Circle</item>
                     </param>
-                    <param name="knob_scale_utilities_color" type="color" appearance="colorbutton" _gui-text="Line color" default="#ff6600"></param>
-                    <param name="knob_scale_utilities_line_width" type="float" min="0" max="10" default="1" precision="2" _gui-text="Line width">0.2</param>
-                    <param name="knob_scale_utilities_guide_dimension" type="float" min="0" max="100" default="6.5" precision="2" _gui-text="Guide diameter">6.5</param>
+                    <param name="knob_scale_utilities_color" type="color" appearance="colorbutton" gui-text="Line color" default="#ff6600"></param>
+                    <param name="knob_scale_utilities_line_width" type="float" min="0" max="10" default="1" precision="2" gui-text="Line width">0.2</param>
+                    <param name="knob_scale_utilities_guide_dimension" type="float" min="0" max="100" default="6.5" precision="2" gui-text="Guide diameter">6.5</param>
                     <separator/>
 
                     <label appearance="header">PCB COMPONENT PLAN</label>
-                    <param name="knob_scale_utilities_add_pcb_component_guide" type="boolean" _gui-text="Add component guide">true</param>
-                    <param name="knob_scale_utilities_pcb_color" type="color" appearance="colorbutton" _gui-text="Line color" default="#ff00ff"></param>
-                    <param name="knob_scale_utilities_pcb_line_width" type="float" min="0" max="10" default="1" precision="2" _gui-text="Line width">0.2</param>
-                    <param name="knob_scale_utilities_pcb_guide_dimension" type="float" min="0" max="100" default="6.5" precision="2" _gui-text="Guide dimension">6.5</param>
+                    <param name="knob_scale_utilities_add_pcb_component_guide" type="boolean" gui-text="Add component guide">true</param>
+                    <param name="knob_scale_utilities_pcb_color" type="color" appearance="colorbutton" gui-text="Line color" default="#ff00ff"></param>
+                    <param name="knob_scale_utilities_pcb_line_width" type="float" min="0" max="10" default="1" precision="2" gui-text="Line width">0.2</param>
+                    <param name="knob_scale_utilities_pcb_guide_dimension" type="float" min="0" max="100" default="6.5" precision="2" gui-text="Guide dimension">6.5</param>
                     <separator/>   
             
                 <spacer/>
@@ -419,8 +419,8 @@
                     <spacer/>
                     
                     <param name="slider_orientation" type="optiongroup" gui-text="Orientation">
-                       <option value="1">Vertical</option>
-                       <option value="2">Horizontal</option>
+                       <item value="1">Vertical</item>
+                       <item value="2">Horizontal</item>
                     </param>
                     <separator/>
                 </vbox>
@@ -430,25 +430,25 @@
                 <vbox>
                     <label appearance="header">COLORS</label>
                     <separator/>
-                    <param name="slider_coarse_color" type="color" appearance="colorbutton" _gui-text="Coarse color" default="#fefefe"></param>
-                    <param name="slider_coarse_stroke_color" type="color" appearance="colorbutton" _gui-text="Coarse stroke color" default="#333333"></param>
+                    <param name="slider_coarse_color" type="color" appearance="colorbutton" gui-text="Coarse color" default="#fefefe"></param>
+                    <param name="slider_coarse_stroke_color" type="color" appearance="colorbutton" gui-text="Coarse stroke color" default="#333333"></param>
                     <spacer/>
                     <spacer/>
                     <spacer/>
                     <spacer/>
                     <separator/>
                     <spacer/>
-                    <param name="slider_cursor_color" type="color" appearance="colorbutton" _gui-text="Cursor color" default="#333333"></param>
-                    <param name="slider_cursor_stroke_color" type="color" appearance="colorbutton" _gui-text="Cursor stroke color" default="#333333"></param>
+                    <param name="slider_cursor_color" type="color" appearance="colorbutton" gui-text="Cursor color" default="#333333"></param>
+                    <param name="slider_cursor_stroke_color" type="color" appearance="colorbutton" gui-text="Cursor stroke color" default="#333333"></param>
                     <param name="slider_cursor_type" type="optiongroup" gui-text="Cursor type">
-                       <option value="1">Dot</option>
-                       <option value="2">Rectangle</option>
+                       <item value="1">Dot</item>
+                       <item value="2">Rectangle</item>
                     </param>
 
                     <spacer/>
 
                     <separator/>
-                    <param name="slider_cursor_tick_color" type="color" appearance="colorbutton" _gui-text="Cursor tick color" default="#333333"></param>
+                    <param name="slider_cursor_tick_color" type="color" appearance="colorbutton" gui-text="Cursor tick color" default="#333333"></param>
                 </vbox>
                 <spacer/>
                 <separator/>
@@ -456,20 +456,20 @@
                 <vbox>
                     <label appearance="header">DIMENSIONS</label>
                     <separator/>
-                     <param name="slider_coarse_lenght" type="float" min="1" max="120" default="60" precision="2" _gui-text="Coarse">60</param>
-                     <param name="slider_coarse_gap" type="float" min="1" max="120" default="60" precision="2" _gui-text="Gap">6</param>
-                     <param name="slider_coarse_stroke_width" type="float" min="0" max="5" default="1" precision="1" _gui-text="Coarse stroke width">1</param>
-                     <param name="slider_coarse_round_edges" type="boolean" _gui-text="Round the edges">false</param>
+                     <param name="slider_coarse_lenght" type="float" min="1" max="120" default="60" precision="2" gui-text="Coarse">60</param>
+                     <param name="slider_coarse_gap" type="float" min="1" max="120" default="60" precision="2" gui-text="Gap">6</param>
+                     <param name="slider_coarse_stroke_width" type="float" min="0" max="5" default="1" precision="1" gui-text="Coarse stroke width">1</param>
+                     <param name="slider_coarse_round_edges" type="boolean" gui-text="Round the edges">false</param>
 
                     <separator/>
-                     <param name="slider_cursor_height" type="float" min="1" max="40" default="6" precision="2" _gui-text="Cursor height">6</param>
-                     <param name="slider_cursor_width" type="float" min="1" max="40" default="12" precision="2" _gui-text="Cursor width/radius">12</param>
-                     <param name="slider_cursor_stroke_width" type="float" min="0" max="10" default="1" precision="2" _gui-text="Cursor Stroke width">1</param>
-                     <param name="slider_cursor_round_edges" type="float" _gui-text="Round the cursor edges" min="0" precision="2" default="0">0</param>
+                     <param name="slider_cursor_height" type="float" min="1" max="40" default="6" precision="2" gui-text="Cursor height">6</param>
+                     <param name="slider_cursor_width" type="float" min="1" max="40" default="12" precision="2" gui-text="Cursor width/radius">12</param>
+                     <param name="slider_cursor_stroke_width" type="float" min="0" max="10" default="1" precision="2" gui-text="Cursor Stroke width">1</param>
+                     <param name="slider_cursor_round_edges" type="float" gui-text="Round the cursor edges" min="0" precision="2" default="0">0</param>
                      <spacer />
                      <spacer />
                      <separator/>
-                     <param name="slider_cursor_tick_width" type="float" min="0" max="120" default="1" precision="2" _gui-text="Cursor tick width">0.5</param>
+                     <param name="slider_cursor_tick_width" type="float" min="0" max="120" default="1" precision="2" gui-text="Cursor tick width">0.5</param>
                 </vbox>
                 <spacer/>
                 <separator/>
@@ -477,9 +477,9 @@
                 <vbox>
 				    <label appearance="header">POSITION</label>
 					<separator/>
-					<param name="slider_pos_define" type="boolean" _gui-text="Define slider position">false</param>
-					<param name="slider_pos_x" type="float" min="0" max="10000" default="10" precision="2" _gui-text="X position">10.0</param>
-					<param name="slider_pos_y" type="float" min="0" max="10000" default="10" precision="2" _gui-text="Y position">10.0</param>
+					<param name="slider_pos_define" type="boolean" gui-text="Define slider position">false</param>
+					<param name="slider_pos_x" type="float" min="0" max="10000" default="10" precision="2" gui-text="X position">10.0</param>
+					<param name="slider_pos_y" type="float" min="0" max="10000" default="10" precision="2" gui-text="Y position">10.0</param>
 					<separator/>
 				</vbox>
             </hbox>
@@ -491,13 +491,13 @@
                     <label appearance="header">SCALE</label>
                     <separator/>
                     <param name="slider_scale_position" default="3" type="optiongroup" appearance="combo" gui-text="Position">
-                       <option value="1">Left/Top</option>
-                       <option value="2">Right/Bottom</option>
-                       <option value="3">Both</option>
+                       <item value="1">Left/Top</item>
+                       <item value="2">Right/Bottom</item>
+                       <item value="3">Both</item>
                     </param>
 
-                    <param name="slider_scale_h_offset" type="float" min="0" max="30" default="10" precision="2" _gui-text="H offset">10</param>
-                    <param name="slider_scale_v_offset" type="float" min="0" max="10" default="4" precision="2" _gui-text="V offset">4</param>
+                    <param name="slider_scale_h_offset" type="float" min="0" max="30" default="10" precision="2" gui-text="H offset">10</param>
+                    <param name="slider_scale_v_offset" type="float" min="0" max="10" default="4" precision="2" gui-text="V offset">4</param>
                     <spacer/>
                 </vbox>
                 <spacer/>
@@ -505,30 +505,30 @@
                 <spacer/>
                 <vbox>
                     <label appearance="header">TICKS</label>
-                    <param name="slider_scale_tick_color" type="color" appearance="colorbutton" _gui-text="Ticks color" default="#333333"></param>
+                    <param name="slider_scale_tick_color" type="color" appearance="colorbutton" gui-text="Ticks color" default="#333333"></param>
                     <separator/>
-                    <param name="slider_scale_ticks_number" type="int" min="2" max="999" default="10" precision="2" _gui-text="Number of ticks">10</param>
-                    <param name="slider_scale_ticks_start_size" type="float" min="0.1" max="2" default="1" precision="1" _gui-text="Ticks start size">2</param>
-                    <param name="slider_scale_ticks_end_size" type="float" min="0" max="2" default="1" precision="1" _gui-text="Ticks end size">2</param>
-                    <param name="slider_scale_ticks_start_lenght" type="float" min="0.1" max="999" default="1" precision="1" _gui-text="Ticks start lenght">2</param>
-                    <param name="slider_scale_ticks_end_lenght" type="float" min="0" max="999" default="1" precision="1" _gui-text="Ticks end lenght">2</param>
+                    <param name="slider_scale_ticks_number" type="int" min="2" max="999" default="10" precision="2" gui-text="Number of ticks">10</param>
+                    <param name="slider_scale_ticks_start_size" type="float" min="0.1" max="2" default="1" precision="1" gui-text="Ticks start size">2</param>
+                    <param name="slider_scale_ticks_end_size" type="float" min="0" max="2" default="1" precision="1" gui-text="Ticks end size">2</param>
+                    <param name="slider_scale_ticks_start_lenght" type="float" min="0.1" max="999" default="1" precision="1" gui-text="Ticks start lenght">2</param>
+                    <param name="slider_scale_ticks_end_lenght" type="float" min="0" max="999" default="1" precision="1" gui-text="Ticks end lenght">2</param>
                     <spacer/>
                     <label appearance="header">LINE</label>
                     <separator/>
-                    <param name="slider_scale_add_perpendicular_line" type="boolean" _gui-text="Add perpendicular line">false</param>
-                    <param name="slider_scale_perpendicular_line_width" type="float" min="0.1" max="20" default="0.2" precision="1" _gui-text="Perpendicular line width">0.2</param>
+                    <param name="slider_scale_add_perpendicular_line" type="boolean" gui-text="Add perpendicular line">false</param>
+                    <param name="slider_scale_perpendicular_line_width" type="float" min="0.1" max="20" default="0.2" precision="1" gui-text="Perpendicular line width">0.2</param>
                 </vbox>
                 <spacer/>
                 <separator/>
                 <spacer/>
                 <vbox>
                     <label appearance="header">SUBTICKS</label>
-                    <param name="slider_scale_subtick_color" type="color" appearance="colorbutton" _gui-text="Subticks color" default="#333333"></param>
+                    <param name="slider_scale_subtick_color" type="color" appearance="colorbutton" gui-text="Subticks color" default="#333333"></param>
                     <separator/>
-                    <param name="slider_scale_add_subticks" type="boolean" _gui-text="Add subticks">false</param>
-                    <param name="slider_scale_subticks_number" type="int" min="1" max="100" default="0" precision="1" _gui-text="Number of subticks">1</param>
-                    <param name="slider_scale_subticks_size" type="float" min="0.1" max="20" default="1" precision="1" _gui-text="Subticks size">1</param>
-                    <param name="slider_scale_subtick_lenght" type="float" min="0.1" max="20" default="1" precision="1" _gui-text="Subticks lenght">2</param>
+                    <param name="slider_scale_add_subticks" type="boolean" gui-text="Add subticks">false</param>
+                    <param name="slider_scale_subticks_number" type="int" min="1" max="100" default="0" precision="1" gui-text="Number of subticks">1</param>
+                    <param name="slider_scale_subticks_size" type="float" min="0.1" max="20" default="1" precision="1" gui-text="Subticks size">1</param>
+                    <param name="slider_scale_subtick_lenght" type="float" min="0.1" max="20" default="1" precision="1" gui-text="Subticks lenght">2</param>
                     <spacer/>
                 </vbox>
                 <spacer/>
@@ -536,23 +536,23 @@
                 <spacer/>
                 <vbox>
                     <label appearance="header">LABELS</label>
-                    <param name="slider_scale_label_color" type="color" appearance="colorbutton" _gui-text="Label color" default="#333333"></param>
+                    <param name="slider_scale_label_color" type="color" appearance="colorbutton" gui-text="Label color" default="#333333"></param>
                     <separator/>
-                    <param name="slider_scale_add_label" type="boolean" _gui-text="Add labels">false</param>
-                    <param name="slider_scale_label_start" type="float" min="-999" max="999" default="1" precision="2" _gui-text="Start value">1</param>
-                    <param name="slider_scale_label_end" type="float" min="-999" default="10" max="999" precision="2" _gui-text="End value">10</param>
-                    <param name="slider_scale_add_plus_sign" type="boolean" _gui-text="Add '+' sign to positive numebrs">false</param>
-                    <param name="slider_scale_label_rounding_float" type="int" min="0" max="3" default="1" precision="1" _gui-text="Rounding float">1</param>
-                    <param name="slider_scale_label_reverse_order" type="boolean" _gui-text="Reverse order">false</param>
+                    <param name="slider_scale_add_label" type="boolean" gui-text="Add labels">false</param>
+                    <param name="slider_scale_label_start" type="float" min="-999" max="999" default="1" precision="2" gui-text="Start value">1</param>
+                    <param name="slider_scale_label_end" type="float" min="-999" default="10" max="999" precision="2" gui-text="End value">10</param>
+                    <param name="slider_scale_add_plus_sign" type="boolean" gui-text="Add '+' sign to positive numebrs">false</param>
+                    <param name="slider_scale_label_rounding_float" type="int" min="0" max="3" default="1" precision="1" gui-text="Rounding float">1</param>
+                    <param name="slider_scale_label_reverse_order" type="boolean" gui-text="Reverse order">false</param>
                     <param name="slider_scale_label_position" default="3" type="optiongroup" appearance="combo" gui-text="Label position">
-                       <option value="1">Left/Top</option>
-                       <option value="2">Right/Bottom</option>
-                       <option value="3">Both</option>
+                       <item value="1">Left/Top</item>
+                       <item value="2">Right/Bottom</item>
+                       <item value="3">Both</item>
                     </param>
-                    <param name="slider_scale_label_font_size" type="float" min="1" max="10" default="1" precision="1" _gui-text="Label font size">1</param>
-                    <param name="slider_scale_label_offset_tl" type="float" min="-10" max="30" default="1" precision="2" _gui-text="Label offset Left/Top">0</param>
-                    <param name="slider_scale_label_offset_br" type="float" min="-10" max="30" default="1" precision="2" _gui-text="Label offset Right/Bottom">0</param>
-                    <param name="slider_scale_label_offset_adj" type="float" min="-10" max="30" default="1" precision="2" _gui-text="Label fine positioning">0</param>
+                    <param name="slider_scale_label_font_size" type="float" min="1" max="10" default="1" precision="1" gui-text="Label font size">1</param>
+                    <param name="slider_scale_label_offset_tl" type="float" min="-10" max="30" default="1" precision="2" gui-text="Label offset Left/Top">0</param>
+                    <param name="slider_scale_label_offset_br" type="float" min="-10" max="30" default="1" precision="2" gui-text="Label offset Right/Bottom">0</param>
+                    <param name="slider_scale_label_offset_adj" type="float" min="-10" max="30" default="1" precision="2" gui-text="Label fine positioning">0</param>
                     <param name="slider_scale_label_add_suffix" type="string" gui-text="Label suffix"></param>
                 </vbox>
                 <spacer/>
@@ -560,35 +560,35 @@
                 <spacer/>
                 <!-- <vbox>
                     <label appearance="header">UTILITIES</label> 
-                    <param name="slider_scale_utilities_color" type="color" appearance="colorbutton" _gui-text="Line color" default="#333333"></param>
+                    <param name="slider_scale_utilities_color" type="color" appearance="colorbutton" gui-text="Line color" default="#333333"></param>
                     <separator/>
-                    <param name="slider_scale_utilities_add_drill_guide" type="boolean" _gui-text="Add drill guide">false</param>
-                    <param name="slider_scale_utilities_line_width" type="float" min="0" max="10" default="1" precision="2" _gui-text="Line width">0.2</param>
+                    <param name="slider_scale_utilities_add_drill_guide" type="boolean" gui-text="Add drill guide">false</param>
+                    <param name="slider_scale_utilities_line_width" type="float" min="0" max="10" default="1" precision="2" gui-text="Line width">0.2</param>
                     <separator/>
-                    <param name="slider_scale_utilities_guide_round_edges" type="boolean" _gui-text="Round the edges">false</param>
+                    <param name="slider_scale_utilities_guide_round_edges" type="boolean" gui-text="Round the edges">false</param>
                     <separator/>
                 </vbox> -->
                 <vbox>
                     <label appearance="header">UTILITIES</label>
                     <!-- <label appearance="header">CENTERING CIRCLE</label>
-                    <param name="knob_scale_add_centering_circle" type="boolean" _gui-text="Add centering circle">false</param>
-                    <param name="knob_scale_utilities_centering_color" type="color" appearance="colorbutton" _gui-text="Line color" default="#008000"></param>
-                    <param name="knob_scale_utilities_centering_line_width" type="float" min="0" max="10" default="1" precision="2" _gui-text="Line width">0.1</param>
-                    <param name="knob_scale_utilities_centering_guide_offset" type="float" min="0" max="100" default="3" precision="2" _gui-text="Guide offset">3</param>
+                    <param name="knob_scale_add_centering_circle" type="boolean" gui-text="Add centering circle">false</param>
+                    <param name="knob_scale_utilities_centering_color" type="color" appearance="colorbutton" gui-text="Line color" default="#008000"></param>
+                    <param name="knob_scale_utilities_centering_line_width" type="float" min="0" max="10" default="1" precision="2" gui-text="Line width">0.1</param>
+                    <param name="knob_scale_utilities_centering_guide_offset" type="float" min="0" max="100" default="3" precision="2" gui-text="Guide offset">3</param>
                     <separator/> -->
                     <separator/>
                     <label appearance="header">PANEL DRILLING PLAN</label>
-                    <param name="slider_scale_utilities_add_drill_guide" type="boolean" _gui-text="Add drill guide">true</param>
-                    <param name="slider_scale_utilities_drill_color" type="color" appearance="colorbutton" _gui-text="Line color" default="#ff6600"></param>
-                    <param name="slider_scale_utilities_drill_line_width" type="float" min="0" max="10" default="1" precision="2" _gui-text="Line width">0.2</param>
-                    <param name="slider_scale_utilities_guide_round_edges" type="boolean" _gui-text="Round the edges">false</param>
+                    <param name="slider_scale_utilities_add_drill_guide" type="boolean" gui-text="Add drill guide">true</param>
+                    <param name="slider_scale_utilities_drill_color" type="color" appearance="colorbutton" gui-text="Line color" default="#ff6600"></param>
+                    <param name="slider_scale_utilities_drill_line_width" type="float" min="0" max="10" default="1" precision="2" gui-text="Line width">0.2</param>
+                    <param name="slider_scale_utilities_guide_round_edges" type="boolean" gui-text="Round the edges">false</param>
                     <separator/>
 
                     <label appearance="header">PCB COMPONENT PLAN</label>
-                    <param name="slider_scale_utilities_add_pcb_component_guide" type="boolean" _gui-text="Add component guide">true</param>
-                    <param name="slider_scale_utilities_pcb_color" type="color" appearance="colorbutton" _gui-text="Line color" default="#ff00ff"></param>
-                    <param name="slider_scale_utilities_pcb_line_width" type="float" min="0" max="10" default="1" precision="2" _gui-text="Line width">0.2</param>
-                    <param name="slider_scale_utilities_pcb_guide_dimension" type="float" min="0" max="100" default="6.5" precision="2" _gui-text="Guide dimension">6.5</param>
+                    <param name="slider_scale_utilities_add_pcb_component_guide" type="boolean" gui-text="Add component guide">true</param>
+                    <param name="slider_scale_utilities_pcb_color" type="color" appearance="colorbutton" gui-text="Line color" default="#ff00ff"></param>
+                    <param name="slider_scale_utilities_pcb_line_width" type="float" min="0" max="10" default="1" precision="2" gui-text="Line width">0.2</param>
+                    <param name="slider_scale_utilities_pcb_guide_dimension" type="float" min="0" max="100" default="6.5" precision="2" gui-text="Guide dimension">6.5</param>
                     <separator/>   
             
                 <spacer/>
@@ -604,14 +604,14 @@
                     <param name="jack_name" type="string" gui-text="Name"></param>
                     <spacer/>
                     <param name="jack_type" default="1" type="optiongroup" appearance="combo" gui-text="Type">
-                       <option value="1">3.5mm</option>
-                       <option value="2">1/4 in</option>
+                       <item value="1">3.5mm</item>
+                       <item value="2">1/4 in</item>
                     </param>
                     <spacer/>
                     <param name="jack_nut_type" default="1" type="optiongroup" appearance="combo" gui-text="Type">
-                       <option value="1">Knurled</option>
-                       <option value="2">Hex (Metal)</option>
-                       <option value="3">Hex (Plastic)</option>
+                       <item value="1">Knurled</item>
+                       <item value="2">Hex (Metal)</item>
+                       <item value="3">Hex (Plastic)</item>
 					</param>
                    <separator/>
                 </vbox>
@@ -621,9 +621,9 @@
 				<vbox>
 					<label appearance="header">COLORS</label>
 					<separator/>
-                    <param name="jack_color" type="color" appearance="colorbutton" _gui-text="Jack color" default="#C0C0C0"></param>
-                    <param name="jack_nut_color" type="color" appearance="colorbutton" _gui-text="Nut color" default="#808080"></param>
-                    <param name="jack_nut_outline_color" type="color" appearance="colorbutton" _gui-text="Nut outline" default="#404040"></param>
+                    <param name="jack_color" type="color" appearance="colorbutton" gui-text="Jack color" default="#C0C0C0"></param>
+                    <param name="jack_nut_color" type="color" appearance="colorbutton" gui-text="Nut color" default="#808080"></param>
+                    <param name="jack_nut_outline_color" type="color" appearance="colorbutton" gui-text="Nut outline" default="#404040"></param>
                     <separator/>
 				</vbox>
                 <spacer/>
@@ -632,9 +632,9 @@
                 <vbox>
 				    <label appearance="header">POSITION</label>
 					<separator/>
-					<param name="jack_pos_define" type="boolean" _gui-text="Define jack position">false</param>
-					<param name="jack_pos_x" type="float" min="0" max="10000" default="10" precision="2" _gui-text="X position">10.0</param>
-					<param name="jack_pos_y" type="float" min="0" max="10000" default="10" precision="2" _gui-text="Y position">10.0</param>
+					<param name="jack_pos_define" type="boolean" gui-text="Define jack position">false</param>
+					<param name="jack_pos_x" type="float" min="0" max="10000" default="10" precision="2" gui-text="X position">10.0</param>
+					<param name="jack_pos_y" type="float" min="0" max="10000" default="10" precision="2" gui-text="Y position">10.0</param>
 					<separator/>
 				</vbox>
                  <spacer/>
@@ -643,29 +643,29 @@
                 <vbox>
                     <label appearance="header">UTILITIES</label>
                     <label appearance="header">CENTERING CIRCLE</label>
-                    <param name="jack_utilities_add_centering_circle" type="boolean" _gui-text="Add centering circle">false</param>
-                    <param name="jack_utilities_centering_color" type="color" appearance="colorbutton" _gui-text="Line color" default="#008000"></param>
-                    <param name="jack_utilities_centering_line_width" type="float" min="0" max="10" default="1" precision="2" _gui-text="Line width">0.1</param>
-                    <param name="jack_utilities_centering_guide_offset" type="float" min="0" max="100" default="3" precision="2" _gui-text="Guide offset">3</param>
+                    <param name="jack_utilities_add_centering_circle" type="boolean" gui-text="Add centering circle">false</param>
+                    <param name="jack_utilities_centering_color" type="color" appearance="colorbutton" gui-text="Line color" default="#008000"></param>
+                    <param name="jack_utilities_centering_line_width" type="float" min="0" max="10" default="1" precision="2" gui-text="Line width">0.1</param>
+                    <param name="jack_utilities_centering_guide_offset" type="float" min="0" max="100" default="3" precision="2" gui-text="Guide offset">3</param>
                     <separator/>
                     <separator/>
                     <label appearance="header">PANEL DRILLING PLAN</label>
-                    <param name="jack_utilities_add_drill_guide" type="boolean" _gui-text="Add drill guide">true</param>
-                    <param name="jack_utilities_drill_guide_type" type="optiongroup" _gui-text="Drill guide type" appearance="combo">
-                        <option value="2">Cross</option>
-                        <option value="3">Dot</option>
-                        <option value="4">Circle</option>
+                    <param name="jack_utilities_add_drill_guide" type="boolean" gui-text="Add drill guide">true</param>
+                    <param name="jack_utilities_drill_guide_type" type="optiongroup" gui-text="Drill guide type" appearance="combo">
+                        <item value="2">Cross</item>
+                        <item value="3">Dot</item>
+                        <item value="4">Circle</item>
                     </param>
-                    <param name="jack_utilities_color" type="color" appearance="colorbutton" _gui-text="Line color" default="#ff6600"></param>
-                    <param name="jack_utilities_line_width" type="float" min="0" max="10" default="1" precision="2" _gui-text="Line width">0.2</param>
-                    <param name="jack_utilities_guide_dimension" type="float" min="0" max="100" default="6.5" precision="2" _gui-text="Guide diameter">6.5</param>
+                    <param name="jack_utilities_color" type="color" appearance="colorbutton" gui-text="Line color" default="#ff6600"></param>
+                    <param name="jack_utilities_line_width" type="float" min="0" max="10" default="1" precision="2" gui-text="Line width">0.2</param>
+                    <param name="jack_utilities_guide_dimension" type="float" min="0" max="100" default="6.5" precision="2" gui-text="Guide diameter">6.5</param>
                     <separator/>
 
                     <label appearance="header">PCB COMPONENT PLAN</label>
-                    <param name="jack_utilities_add_pcb_component_guide" type="boolean" _gui-text="Add component guide">true</param>
-                    <param name="jack_utilities_pcb_color" type="color" appearance="colorbutton" _gui-text="Line color" default="#ff00ff"></param>
-                    <param name="jack_utilities_pcb_line_width" type="float" min="0" max="10" default="1" precision="2" _gui-text="Line width">0.2</param>
-                    <param name="jack_utilities_pcb_guide_dimension" type="float" min="0" max="100" default="6.5" precision="2" _gui-text="Guide dimension">6.5</param>
+                    <param name="jack_utilities_add_pcb_component_guide" type="boolean" gui-text="Add component guide">true</param>
+                    <param name="jack_utilities_pcb_color" type="color" appearance="colorbutton" gui-text="Line color" default="#ff00ff"></param>
+                    <param name="jack_utilities_pcb_line_width" type="float" min="0" max="10" default="1" precision="2" gui-text="Line width">0.2</param>
+                    <param name="jack_utilities_pcb_guide_dimension" type="float" min="0" max="100" default="6.5" precision="2" gui-text="Guide dimension">6.5</param>
                     <separator/>   
                 <spacer/>
                 

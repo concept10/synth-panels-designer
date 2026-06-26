@@ -29,21 +29,21 @@ July 2023 Update 1.8
 - improved layers and elements naming
 - add new sponsor: Alphalab Audio (Would you sponsor Synth Panel Designer? info@synthpanels.design)
 
+2026 Update (GitHub fork - concept10)
+- Inkscape 1.3/1.4 compatibility: replaced deprecated _gui-text attributes with gui-text in INX
+- Inkscape 1.3/1.4 compatibility: replaced deprecated <option> elements with <item> in optiongroups
+- Updated self.svg.selected to self.svg.selection (Inkscape 1.3+ API)
+- Removed unused imports (sys, textwrap, argparse) and dead code (composed_transform helper)
+- Removed unused global argparse.ArgumentParser instance
+
 '''
 
-import sys
-from textwrap import fill
-
 import inkex
-import argparse
 import os
-from inkex.elements import ShapeElement
 
 from lxml import etree
 from inkex.elements import Circle, PathElement, Rectangle, TextElement
 from math import *
-
-options = argparse.ArgumentParser(description='Panel parameters')
 
 Orange = '#f6921e'
 Blue =   '#0000FF'
@@ -1179,8 +1179,8 @@ class SynthPanelEffect(inkex.Effect):
                 self.svg.append(knobs)
 
         elif part == 3: #knobs scales
-            sknob = self.svg.selected
-            bboxes = [node.bounding_box().center for node in self.svg.selected.values()]
+            sknob = self.svg.selection
+            bboxes = [node.bounding_box().center for node in self.svg.selection.values()]
             centers = [ (c.x,c.y) for c in bboxes] # turn vectors into lists
 			
             # find average of all centers.
@@ -1601,7 +1601,7 @@ class SynthPanelEffect(inkex.Effect):
                 sslider = self.svg.selection.first()
                 bbox = sslider.bounding_box()
 
-                bboxes = [node.bounding_box().center for node in self.svg.selected.values()]
+                bboxes = [node.bounding_box().center for node in self.svg.selection.values()]
                 centers = [ (c.x,c.y) for c in bboxes] # turn vectors into lists
 			
                 # find average of all centers.
@@ -2171,13 +2171,6 @@ class SynthPanelEffect(inkex.Effect):
 
                 self.svg.append(jacks)
 
-
-# Borrowed from inkscape-extensions 1.1, remove when Inkscape 1.1 comes out
-def composed_transform(elem, other=None):
-    parent = elem.getparent()
-    if parent is not None and isinstance(parent, ShapeElement):
-        return parent.composed_transform() * elem.transform
-    return elem.transform
 
 if __name__ == '__main__':
     # Create effect instance and apply it.

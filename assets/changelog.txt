@@ -1,3 +1,10 @@
+2026 Update - Inkscape 1.3/1.4 Compatibility (GitHub fork by concept10)
+- Replaced all deprecated _gui-text attributes with gui-text in INX file
+- Replaced deprecated <option> elements with <item> elements in optiongroups
+- Updated self.svg.selected to self.svg.selection (Inkscape 1.3+ API)
+- Removed unused imports and dead code (composed_transform helper, argparse global)
+- Extension now requires Inkscape 1.2 or later
+
 Synth Panel Designer 1.5 The Mega Update - 16 January 2022
 
 Starting from this version you need INKSCAPE 1.2
